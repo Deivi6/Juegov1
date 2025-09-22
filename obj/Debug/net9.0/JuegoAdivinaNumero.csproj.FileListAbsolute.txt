@@ -1,0 +1,14 @@
+C:\Users\deivi\JuegoAdivinaNumero\bin\Debug\net9.0\JuegoAdivinaNumero.exe
+C:\Users\deivi\JuegoAdivinaNumero\bin\Debug\net9.0\JuegoAdivinaNumero.deps.json
+C:\Users\deivi\JuegoAdivinaNumero\bin\Debug\net9.0\JuegoAdivinaNumero.runtimeconfig.json
+C:\Users\deivi\JuegoAdivinaNumero\bin\Debug\net9.0\JuegoAdivinaNumero.dll
+C:\Users\deivi\JuegoAdivinaNumero\bin\Debug\net9.0\JuegoAdivinaNumero.pdb
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\JuegoAdivinaNumero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\JuegoAdivinaNumero.AssemblyInfoInputs.cache
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\JuegoAdivinaNumero.AssemblyInfo.cs
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\JuegoAdivinaNumero.csproj.CoreCompileInputs.cache
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\JuegoAdivinaNumero.dll
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\refint\JuegoAdivinaNumero.dll
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\JuegoAdivinaNumero.pdb
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\JuegoAdivinaNumero.genruntimeconfig.cache
+C:\Users\deivi\JuegoAdivinaNumero\obj\Debug\net9.0\ref\JuegoAdivinaNumero.dll
